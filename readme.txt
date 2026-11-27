@@ -2,7 +2,7 @@
 Contributors: dbwmediadennis
 Tags: logo carousel, logo slider, logo marquee, text marquee, client logos
 Requires at least: 6.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.2
 Stable tag: 2.5.0
 License: GPLv2 or later
